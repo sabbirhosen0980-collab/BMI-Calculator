@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+  <div class="container">
+    <div class="form-card">
+
+      <div class="icon">BMI Calculator</div>
+
+      <h2>Personal Information</h2>
+      <p class="subtitle">Enter your details below</p>
+
+      <form id="myForm">
+
+        <div class="input-group">
+          <label>Age</label>
+          <input id="age" type="number" placeholder="Enter your age">
+        </div>
+
+        <div class="input-group">
+          <label>Gender</label>
+          <select id="gender">
+            <option value="">Select your gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label>Height (cm)</label>
+          <input id="height" type="number" placeholder="Enter your height">
+        </div>
+
+        <div class="input-group">
+          <label>Weight (kg)</label>
+          <input id="weight" type="number" placeholder="Enter your weight">
+        </div>
+
+        <button id="calculate" type="submit">
+          Calculate Now →
+        </button>
+
+      </form>
+
+      <h3 id="store"></h3>
+
+    </div>
+  </div>
+
+
+
+
+  <script src="JS/scripet.js"></script>
+</body>
+
+</html>
